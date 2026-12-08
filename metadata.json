@@ -1,0 +1,6 @@
+{
+  "name": "BACHI OS",
+  "description": "Sistema operativo académico personal para estudiantes de Bachillerato con horario, tareas, exámenes, notas por trimestres, calendario y asistente BACHI AI.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
